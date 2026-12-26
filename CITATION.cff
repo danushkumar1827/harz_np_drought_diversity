@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Forest diversity and the 2018–2021 drought in Harz National Park: code and data"
+type: software
+authors:
+  - family-names: Raghu
+    given-names: Danush
+    orcid: "https://orcid.org/0009-0004-4891-7165"
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/danushkumar1827/harz_np_drought_diversity"
+abstract: >-
+  Google Earth Engine and Python workflow testing whether pre-drought (2017)
+  leaf-type, spectral and structural diversity of the forest in Harz National
+  Park (Germany) modulated the impact of the 2018–2021 drought. Impact is
+  measured as offset-corrected Landsat summer NDMI z-scores on stable forest;
+  diversity as Sentinel-2 proxies on a 1 km grid. Includes weighted regression
+  with block-clustered standard errors, a pre-drought condition check,
+  space-time event labelling of strong declines, maps and a short report.
+keywords:
+  - drought
+  - forest diversity
+  - drought impact
+  - extreme events
+  - Landsat
+  - Sentinel-2
+  - NDMI
+  - Harz National Park
+  - Google Earth Engine
