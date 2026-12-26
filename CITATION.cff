@@ -9,6 +9,14 @@ authors:
 version: 1.0.0
 date-released: 2026-12-26
 license: MIT
+doi: 10.5281/zenodo.25661609
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25661610
+    description: "DOI of version 1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.25661609
+    description: "Concept DOI (all versions)"
 repository-code: "https://github.com/danushkumar1827/harz_np_drought_diversity"
 abstract: >-
   Google Earth Engine and Python workflow testing whether pre-drought (2017)
