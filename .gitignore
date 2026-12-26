@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# QGIS and OS files
+*.qgz~
+*.aux.xml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Downloaded by 04_maps.py (Natural Earth, ~15 MB)
+data/raw/context/*.zip
